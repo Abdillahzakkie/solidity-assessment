@@ -15,7 +15,7 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "chai": "^4.3.4",
     "chai-bundle": "^1.1.9",
     "chai-as-promised": "^7.1.1",
